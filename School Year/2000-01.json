@@ -1,0 +1,530 @@
+[
+  {
+    "heading": "Classes for CIS Majors",
+    "courses": [
+      {
+        "title": "CIS 211 Computer Science II",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis211&year=00",
+        "terms": {
+          "fall": null,
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis211/",
+            "target": "_parent"
+          },
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": [
+          {
+            "label": "CIS 210",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis210"
+          },
+          "."
+        ]
+      },
+      {
+        "title": "CIS 212 Computer Science III",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis212&year=00",
+        "terms": {
+          "fall": {
+            "url": "https://classes.cs.uoregon.edu/00F/cis212/",
+            "target": "_parent"
+          },
+          "winter": null,
+          "spring": {
+            "url": "https://classes.cs.uoregon.edu/01S/cis212/",
+            "target": "_parent"
+          },
+          "summer": null
+        },
+        "prerequisites": [
+          {
+            "label": "CIS 211",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis211"
+          },
+          "."
+        ]
+      },
+      {
+        "title": "CIS 313 Intermediate Data Structures",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis313&year=00",
+        "terms": {
+          "fall": {
+            "url": "https://classes.cs.uoregon.edu/00F/cis313/",
+            "target": "_parent"
+          },
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis313/",
+            "target": "_parent"
+          },
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": [
+          {
+            "label": "CIS 210",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis210"
+          },
+          ", ",
+          {
+            "label": "CIS 211",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis211"
+          },
+          ", ",
+          {
+            "label": "CIS 212",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis212"
+          },
+          ", MATH 231, MATH 232 with grades of B- or better."
+        ]
+      },
+      {
+        "title": "CIS 315 Intermediate Algorithms",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis315&year=00",
+        "terms": {
+          "fall": null,
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis315/",
+            "target": "_parent"
+          },
+          "spring": {
+            "url": "https://classes.cs.uoregon.edu/01S/cis315/",
+            "target": "_parent"
+          },
+          "summer": null
+        },
+        "prerequisites": [
+          {
+            "label": "CIS 313",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis313"
+          },
+          "."
+        ]
+      },
+      {
+        "title": "CIS 323 Data Structures Lab",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis323&year=00",
+        "terms": {
+          "fall": {
+            "url": "https://classes.cs.uoregon.edu/00F/cis323/",
+            "target": "_parent"
+          },
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis323/",
+            "target": "_parent"
+          },
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": [
+          "CIS 212, MATH 232; coreq for CIS majors: CIS 313."
+        ]
+      },
+      {
+        "title": "CIS 399 Integrated Lab: Unix and C++",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis399&year=00",
+        "terms": {
+          "fall": null,
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis399/",
+            "target": "_parent"
+          },
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": []
+      },
+      {
+        "title": "CIS 425 Principles of Programming Languages",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis425&year=00",
+        "terms": {
+          "fall": {
+            "url": "https://classes.cs.uoregon.edu/00F/cis425/",
+            "target": "_parent"
+          },
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis425/",
+            "target": "_parent"
+          },
+          "spring": {
+            "url": "https://classes.cs.uoregon.edu/01S/cis425/",
+            "target": "_parent"
+          },
+          "summer": null
+        },
+        "prerequisites": [
+          {
+            "label": "CIS 315",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis315"
+          },
+          "."
+        ]
+      }
+    ]
+  },
+  {
+    "heading": "Lower Division",
+    "courses": [
+      {
+        "title": "CIS 120 Information Processing",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis120&year=00",
+        "terms": {
+          "fall": null,
+          "winter": null,
+          "spring": {
+            "url": "https://classes.cs.uoregon.edu/01S/cis120/",
+            "target": "_parent"
+          },
+          "summer": {
+            "url": "https://classes.cs.uoregon.edu/01U/cis120/",
+            "target": "_parent"
+          }
+        },
+        "prerequisites": []
+      }
+    ]
+  },
+  {
+    "heading": "Undergraduate/Graduate",
+    "courses": [
+      {
+        "title": "CIS 410/510 Advanced Computer Graphics",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis510synth&year=00",
+        "terms": {
+          "fall": null,
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis510synth/",
+            "target": "_parent"
+          },
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": []
+      },
+      {
+        "title": "CIS 410/510 Advanced Java",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis410advjava&year=00",
+        "terms": {
+          "fall": null,
+          "winter": null,
+          "spring": null,
+          "summer": {
+            "url": "https://classes.cs.uoregon.edu/01U/cis410advjava/",
+            "target": "_parent"
+          }
+        },
+        "prerequisites": []
+      },
+      {
+        "title": "CIS 410/510 Diagram Languages: UML and beyond",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis510uml&year=00",
+        "terms": {
+          "fall": null,
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis510uml/",
+            "target": "_parent"
+          },
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": []
+      },
+      {
+        "title": "CIS 410/510 Domain-Specific Languages and Software Architectures",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis510dsl&year=00",
+        "terms": {
+          "fall": {
+            "url": "https://classes.cs.uoregon.edu/00F/cis510dsl/",
+            "target": "_parent"
+          },
+          "winter": null,
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": []
+      },
+      {
+        "title": "CIS 410/510 eCommerce",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis410ecomm&year=00",
+        "terms": {
+          "fall": null,
+          "winter": null,
+          "spring": null,
+          "summer": {
+            "url": "https://classes.cs.uoregon.edu/01U/cis410ecomm/",
+            "target": "_parent"
+          }
+        },
+        "prerequisites": [
+          "knowledge of HTML through tables, and introductory-level M.S. Access."
+        ]
+      },
+      {
+        "title": "CIS 410/510 Image Science",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis410image&year=00",
+        "terms": {
+          "fall": null,
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis410image/",
+            "target": "_parent"
+          },
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": []
+      },
+      {
+        "title": "CIS 410/510 Object Oriented Programming in C++",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis410c++&year=00",
+        "terms": {
+          "fall": null,
+          "winter": null,
+          "spring": null,
+          "summer": {
+            "url": "https://classes.cs.uoregon.edu/01U/cis410c++/",
+            "target": "_parent"
+          }
+        },
+        "prerequisites": []
+      },
+      {
+        "title": "CIS 422/522 Software Methodology",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis422&year=00",
+        "terms": {
+          "fall": null,
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis422/",
+            "target": "_parent"
+          },
+          "spring": {
+            "url": "https://classes.cs.uoregon.edu/01S/cis422/",
+            "target": "_parent"
+          },
+          "summer": null
+        },
+        "prerequisites": [
+          {
+            "label": "CIS 313",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis313"
+          },
+          "."
+        ]
+      },
+      {
+        "title": "CIS 442/542 Computer Graphics",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis542&year=00",
+        "terms": {
+          "fall": null,
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis542/",
+            "target": "_parent"
+          },
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": [
+          "CIS 441/541."
+        ]
+      },
+      {
+        "title": "CIS 443/543 User Interfaces",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis443&year=00",
+        "terms": {
+          "fall": {
+            "url": "https://classes.cs.uoregon.edu/00F/cis443/",
+            "target": "_parent"
+          },
+          "winter": null,
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": [
+          {
+            "label": "CIS 313",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis313"
+          },
+          "."
+        ]
+      },
+      {
+        "title": "CIS 452/552 Database Issues",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis452&year=00",
+        "terms": {
+          "fall": null,
+          "winter": null,
+          "spring": {
+            "url": "https://classes.cs.uoregon.edu/01S/cis452/",
+            "target": "_parent"
+          },
+          "summer": null
+        },
+        "prerequisites": [
+          {
+            "label": "CIS 451",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis451"
+          },
+          "."
+        ]
+      },
+      {
+        "title": "CIS 461/561 Introduction to Compilers",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis461&year=00",
+        "terms": {
+          "fall": null,
+          "winter": null,
+          "spring": {
+            "url": "https://classes.cs.uoregon.edu/01S/cis461/",
+            "target": "_parent"
+          },
+          "summer": null
+        },
+        "prerequisites": [
+          {
+            "label": "CIS 314",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis314"
+          },
+          ", 425. ",
+          {
+            "label": "CIS 420",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis420"
+          },
+          " strongly recommended."
+        ]
+      },
+      {
+        "title": "CIS 471/571 Introduction to Artificial Intelligence",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis471&year=00",
+        "terms": {
+          "fall": null,
+          "winter": null,
+          "spring": {
+            "url": "https://classes.cs.uoregon.edu/01S/cis471/",
+            "target": "_parent"
+          },
+          "summer": null
+        },
+        "prerequisites": [
+          {
+            "label": "CIS 315",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis315"
+          },
+          "."
+        ]
+      },
+      {
+        "title": "CIS 490/590 Computer Ethics",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis490&year=00",
+        "terms": {
+          "fall": null,
+          "winter": null,
+          "spring": {
+            "url": "https://classes.cs.uoregon.edu/01S/cis490/",
+            "target": "_parent"
+          },
+          "summer": null
+        },
+        "prerequisites": []
+      }
+    ]
+  },
+  {
+    "heading": "Graduate",
+    "courses": [
+      {
+        "title": "CIS 608 Colloquium",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis608&year=00",
+        "terms": {
+          "fall": null,
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis608/",
+            "target": "_parent"
+          },
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": []
+      },
+      {
+        "title": "CIS 610 Teaching Effectiveness Seminar",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis610tes&year=00",
+        "terms": {
+          "fall": {
+            "url": "https://classes.cs.uoregon.edu/00F/cis610tes/",
+            "target": "_parent"
+          },
+          "winter": null,
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": []
+      }
+    ]
+  },
+  {
+    "heading": "Research Seminars",
+    "courses": [
+      {
+        "title": "CIS 607 Tracking Visual Cognition in HCI",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cis607cog&year=00",
+        "terms": {
+          "fall": null,
+          "winter": {
+            "url": "https://classes.cs.uoregon.edu/01W/cis607cog/",
+            "target": "_parent"
+          },
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": []
+      }
+    ]
+  },
+  {
+    "heading": "CIT Minor",
+    "courses": [
+      {
+        "title": "CIT 281 Web Applications Development I",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cit281&year=00",
+        "terms": {
+          "fall": null,
+          "winter": null,
+          "spring": {
+            "url": "https://classes.cs.uoregon.edu/01S/cit281/",
+            "target": "_parent"
+          },
+          "summer": {
+            "url": "https://classes.cs.uoregon.edu/01U/cit281/",
+            "target": "_parent"
+          }
+        },
+        "prerequisites": [
+          {
+            "label": "CIS 111",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cis111"
+          },
+          " with a B- or higher."
+        ]
+      },
+      {
+        "title": "CIT 381 Database Systems",
+        "url": "https://classes.cs.uoregon.edu/index.php?course=cit381&year=00",
+        "terms": {
+          "fall": {
+            "url": "https://classes.cs.uoregon.edu/00F/cit381/",
+            "target": "_parent"
+          },
+          "winter": null,
+          "spring": null,
+          "summer": null
+        },
+        "prerequisites": [
+          {
+            "label": "CIT 281",
+            "url": "https://classes.cs.uoregon.edu/classindex.php?course=cit281"
+          },
+          "."
+        ]
+      }
+    ]
+  }
+]

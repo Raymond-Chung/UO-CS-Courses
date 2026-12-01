@@ -29,7 +29,7 @@
   <div id='body'>
     <div id='header-space'></div>
     <div id='content' class='width-padding'>
-      <h1>CS 2025/2026 Courses</h1>
+      <h1 id='page-heading'>CS 2025/2026 Courses</h1>
 
       <div class=''>
         <p>
@@ -51,44 +51,7 @@
 
         <h3 class='hide'>Choose Year</h3>
         <div class='tab'>
-          <ul>
-            <li class='tabitem current'><a href='index.html'>2025/26</a></li>
-            <li class='tabitem other'><a href='https://classes.cs.uoregon.edu/index.php?year=24'>2024/25</a></li>
-            <li class='tabitem other'><a href='https://classes.cs.uoregon.edu/index.php?year=23'>2023/24</a></li>
-            <li class='tabitem other'><a href='https://classes.cs.uoregon.edu/index.php?year=22'>2022/23</a></li>
-            <li class='tabitem'>
-              Choose
-              <ul>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=25'>2025/26</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=24'>2024/25</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=23'>2023/24</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=22'>2022/23</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=21'>2021/22</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=20'>2020/21</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=19'>2019/20</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=18'>2018/19</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=17'>2017/18</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=16'>2016/17</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=15'>2015/16</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=14'>2014/15</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=13'>2013/14</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=12'>2012/13</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=11'>2011/12</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=10'>2010/11</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=09'>2009/10</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=08'>2008/09</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=07'>2007/08</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=06'>2006/07</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=05'>2005/06</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=04'>2004/05</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=03'>2003/04</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=02'>2002/03</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=01'>2001/02</a></li>
-                <li><a href='https://classes.cs.uoregon.edu/index.php?year=00'>2000/01</a></li>
-                <li></li>
-              </ul>
-            </li>
-          </ul>
+          <ul id='year-tabs'></ul>
         </div>
         <br>
         <br>
@@ -96,13 +59,13 @@
         <table class='classtable'>
           <thead>
             <tr class='heading'>
-              <th style='min-width:20em'>
+              <th style='min-width:2em'>
                 <a href='http://uocatalog.uoregon.edu/arts-sciences/natural-sciences/computer-sci/#courseinventory' target='_parent'>Catalog</a>
               </th>
-              <th style='padding:.2em;'><a href='https://classes.cs.uoregon.edu/index.php?term=25F'>Fall</a></th>
-              <th style='padding:.2em;'><a href='https://classes.cs.uoregon.edu/index.php?term=26W'>Winter</a></th>
-              <th style='padding:.2em;'><a href='https://classes.cs.uoregon.edu/index.php?term=26S'>Spring</a></th>
-              <th style='padding:.2em;'><a href='https://classes.cs.uoregon.edu/index.php?term=26U'>Summer</a></th>
+              <th style='padding:.2em;'><a id='term-fall' href='https://classes.cs.uoregon.edu/index.php?term=25F'>Fall</a></th>
+              <th style='padding:.2em;'><a id='term-winter' href='https://classes.cs.uoregon.edu/index.php?term=26W'>Winter</a></th>
+              <th style='padding:.2em;'><a id='term-spring' href='https://classes.cs.uoregon.edu/index.php?term=26S'>Spring</a></th>
+              <th style='padding:.2em;'><a id='term-summer' href='https://classes.cs.uoregon.edu/index.php?term=26U'>Summer</a></th>
               <th style='width:100%; max-width:35%;'>Prerequisites</th>
             </tr>
           </thead>

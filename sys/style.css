@@ -208,7 +208,7 @@ br.clear {
 @media (min-width: 600px) {
 	#header h1 {
 		height: 90px;	/* set by abacus */
-		background-image: url(../i/abacus.png);
+		background-image: url(../images/abacus.png);
 		background-repeat: no-repeat;
 		margin: 0px;
 	}
@@ -218,7 +218,7 @@ br.clear {
 		width: 441px; 	/* set by logo */
 		overflow: hidden;
 		text-indent: -999em;
-		background-image: url(../i/logo.png);
+		background-image: url(../images/logo.png);
 		margin-top: 20px;
 		margin-left: 60px;
 	}
@@ -485,7 +485,7 @@ br.clear {
 .check a { display: block; }
 td.check { text-align: center; }
 .check a:hover {
-	background-image: url(../i/OrangeDot.gif);
+	background-image: url(../images/OrangeDot.gif);
 	background-repeat: no-repeat;
 	background-position: center center;
 	text-decoration: none;
@@ -684,7 +684,7 @@ li.tabitem.current { background: #c8ebc8; /* #e1f2da; */}
         height: 35px;
         position: relative;
         z-index: 1000;
-        background-image: url(../i/uologo.png);
+        background-image: url(../images/uologo.png);
         background-repeat: no-repeat;
         border-bottom: 1px solid #333;
 }

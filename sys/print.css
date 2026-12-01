@@ -198,7 +198,7 @@ br.clear {
 	height: 90px;
 	margin: 0; 
 	display: list-item;
-	list-style-image: url(../i/abacus.png);
+	list-style-image: url(../images/abacus.png);
 	list-style-position: inside;
 }
 #header h1 a {
@@ -206,7 +206,7 @@ br.clear {
 	position: absolute;
 	font-weight: normal;
 	display: list-item;
-	content: url(../i/logo.png);
+	content: url(../images/logo.png);
 	list-style-position: inside;
 	margin-top: -70px;
 	margin-left: 90px;
@@ -390,7 +390,7 @@ br.clear {
 .check a { display: block; }
 td.check { text-align: center; }
 .check a:hover {
-	background-image: url(../i/OrangeDot.gif);
+	background-image: url(../images/OrangeDot.gif);
 	background-repeat: no-repeat;
 	background-position: center center;
 	text-decoration: none;
@@ -570,7 +570,7 @@ ul#tabid li ul li { text-align: center; line-height: 120%; }
         position: relative;
         border-bottom: 1px solid #333;
 	display: list-item;
-	list-style-image: url(../i/uologo.png);
+	list-style-image: url(../images/uologo.png);
 	list-style-position: inside;
 }
 
