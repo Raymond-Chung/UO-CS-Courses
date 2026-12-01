@@ -1,0 +1,772 @@
+/*
+   various announcement formats -- jobs/dept/etc. 
+   format is boxed, with border and background color
+*/
+
+.announcement { 
+	border: 2px solid #9bd; 
+	background-color: #d6dede;
+	padding: .5em;
+	margin-top: 2em;
+	margin-bottom: 1em;
+}
+.announcement .title { 
+	font-size: 110%; 
+	font-weight: bolder; 
+}
+.announcement .abstract { padding: 0 1em 0 1em; }
+.announcement pre {
+	font-weight: normal;
+	line-height: 110%;
+}
+
+/*
+   these are the base tag formats for the whole site, no classes
+*/
+
+body, html { height: 100%; }
+
+body { 
+        padding: 0px;
+        margin: 0px;
+        color: #333;
+	min-width: 510px;
+}
+
+body, table, input, textarea {
+        font-size: 14px;
+        font-family: calibri, arial, sans-serif;
+}
+
+h1 {	color: #444; }
+
+h2 {	color: #555; }
+
+table {	width: 100%; }
+
+a {
+        color: green;
+        text-decoration: none;
+}
+
+a:hover {
+        text-decoration: underline;
+}
+/*
+   used in /people phonebooks
+   format is boxed with background color
+*/
+
+.phonebook {
+	font-size: 115%;
+	background-color: #e1f2da;
+	padding: .5em;
+	margin-top: 1em;
+	margin-bottom: 1em;
+}
+
+.phonebook .fn {
+	font-size: 110%;
+	font-weight: bold;
+	width: 35%;
+	float: left;
+	display: block;
+}
+
+.phonebook .title {
+	padding-left: 2em;
+	width: 40%;
+	float: left;
+}
+
+.phonebook .email, .phonebook .tel { 
+	clear:left; 
+	font-family: "Courier New, Courier, mono";
+}
+
+/* this occurs on the Contact page for mailing addresses */
+.address { font-size: 115%; }
+.address dd { margin-bottom: 1em; }
+
+/* 
+   used for individual faculty information pages
+   just individual settings
+*/
+
+.faculty .position { font-size: 150%; font-weight: bolder; }
+.faculty table { font-size: 105%; float: left; width: 50%; }
+.faculty th { vertical-align: top; white-space: nowrap; }
+.faculty p { font-size: 100%; padding-left: 1em; }
+.faculty ul { font-size: 100%; margin-left: -1em; }
+
+/*
+    global IDs and some generic classes
+*/
+
+#content {
+        margin: 0 auto;
+}
+
+#header {
+        position: relative;
+        color: #fff;
+        box-shadow: 0px 0px 5px #92B48E;
+}
+
+#header h1 { height: 2em; }
+
+#header h1 a { 
+	margin-left: 1em; 
+	color: white;
+}
+
+#body {
+        color: #333;
+        background-color: #ffffcc;
+        overflow: hidden;
+}
+
+#footer {
+        /* color: #C8D9C4; */
+        color: white;
+	padding: 0px 1em 0px 1em;
+}
+
+#header, #footer { 
+	background-color: #406540;
+	border: 1px solid #114812;
+}
+
+#body .width-padding { padding: 15px 35px; }
+
+#footer a { color: #B8DEB3; }
+#footer ul.contact { 
+	list-style: none;
+	float: right;
+}
+
+
+br.clear {
+        clear: both;
+        display: block;
+        height: 0.1px;
+        overflow: hidden;
+}
+
+.width-padding {
+        overflow: hidden;
+        margin: 0 auto;
+        position: relative;
+}
+
+/* floating left or right after the header block */
+.left {
+	margin-right: 10px;
+	float: left;
+}
+
+.right {
+	margin-left: 10px;
+	float: right;
+}
+
+/*
+   float div is used for floating thumbnails
+   fixed size, unlike left class
+*/
+
+.float { overflow: visible; }
+.float ul { 
+	list-style-type: none; 
+	margin: .2em 0 .2em 0;
+}
+.float li { 
+	margin: 0 .2em .5em 1em; 
+	float: left; 
+	height: 150px;
+	width: 150px;
+	text-align: center;
+}
+.float img { border: #000 solid 1px; margin-bottom: 2px; }
+.float a { display: block; font-size: 100%; font-weight: bold; }
+
+/*
+   take an item totally off the display, but leave it for text readers
+*/
+.hide {
+        overflow: hidden;
+        display: inline-block;
+        text-indent: -999em;
+        width: 1px;
+        height: 1px;
+        float: right;
+}
+
+/* .normal { display: none; } */
+.normal { width: 100%; }
+
+@media (min-width: 600px) {
+	#header h1 {
+		height: 90px;	/* set by abacus */
+		background-image: url(../i/abacus.png);
+		background-repeat: no-repeat;
+		margin: 0px;
+	}
+	#header h1 a {
+		display: block;
+		height: 46px; 	/* set by logo */
+		width: 441px; 	/* set by logo */
+		overflow: hidden;
+		text-indent: -999em;
+		background-image: url(../i/logo.png);
+		margin-top: 20px;
+		margin-left: 60px;
+	}
+	.normal { display: block; }
+}
+
+/*
+   these are things that only occur on the home page
+   news/profiles/events/welcome
+*/
+
+.profile dt { color: blue; }
+
+.news h1, .profiles h1 {
+        margin-bottom: 0px;
+}
+
+.events h2 {
+        font-size: 110%;
+        margin: 0px;
+}
+
+.news h3, .profiles h3 {
+        margin-bottom: 0px;
+        margin-top: 1em;
+}
+
+.news ul, .profiles ul, .events ul {
+        margin: 0px;
+        padding: 0px;
+        list-style: none;
+}
+
+.news ul li, .profiles ul li {
+        overflow: hidden;
+}
+
+.news img, .profiles img{
+        float: left;
+        margin-top: .3em;
+        border: 1px solid #aaa;
+        box-shadow: 1px 1px 1px #bbb;
+        margin-right: 1em;
+	height: 5em;
+	width: 5em;
+}
+
+.events div {
+	margin-left: 1em;
+	margin-right: 1em;
+}
+
+#welcome, .profiles {
+        padding-right: 1em;
+        clear: left;
+	margin-right: 2em;
+	min-width: 400px;
+	margin-top: -1em;
+}
+
+#slideshow {
+        margin: 0;
+        margin-bottom: 70px;
+	/* padding-top: 2em; */
+        text-align: center;
+}
+
+@media (min-width: 800px) {
+	#welcome, .profiles { 
+		float: left;
+		width: 48%;
+	}
+	.events, .news {
+		float: right;
+		width: 44%;
+	}
+}
+
+/*
+   navigation bar configuration
+*/
+
+#navigation {
+        border-bottom: 1px solid #ddd;
+	/* background-color: #c8ebc8; old */
+	background-color: #b3c1b3;	/* brighter version of header */
+	/* margin-top: 2px; */
+}
+
+#navigation a {
+        text-decoration: none;
+        font-weight: bold;
+        color: #628458;
+}
+
+#navigation ul {
+        list-style: none;
+        font-size: 115%;
+}
+
+#navigation > ul {
+        margin: 0 15px;
+        padding: 0px;
+        text-align: center;
+}
+
+#navigation > ul > li {
+	margin-right: -4px;
+        padding: 10px 15px;
+	border-right: 1px solid #aaa;
+	border-left: 1px solid #aaa;
+	height: 1.3em;
+}
+
+#navigation .other { background-color: #c8ebcc; }
+#navigation, #navigation *  { z-index: 1000; }
+
+#navigation > ul > li { display: inline-block; }
+#navigation li.parent:hover > ul.child { display: block; }
+
+#navigation li {
+        vertical-align: middle;
+        width: auto;
+        white-space: nowrap;
+        padding: 0 5px;
+}
+
+#navigation li:hover {
+        background-color: #333;
+        z-index: 1001;
+}
+
+#navigation .child li:hover {
+        background-color: #444;
+}
+
+#navigation .child .child li:hover {
+        background-color: #555;
+}
+
+#navigation li:hover > a {
+        color: #BEEFB7;
+}
+
+#navigation .parent {
+        position: relative;
+}
+
+#navigation .child {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        text-align: left;
+        font-size: 13px;
+        background-color: #DBFAD6;
+        margin: 0;
+        padding: 0;
+        min-width: 100%;
+}
+
+#navigation .child a {
+        display: block;
+        padding: 5px;
+}
+
+#navigation .child .child {
+        top: 0;
+        left: 100%;
+}
+
+@media (max-width: 600px) {
+        /* #navigation > ul > li { display: block; } */	/* changes display to one item per line */ 
+}
+
+/* on page search box */
+
+#search {
+	position: absolute;
+	bottom: 1em;
+	right: 1em;
+}
+
+#search input[type=text] {
+        background-color: black;
+        color: lime;
+        border: 0px;
+        padding: 2px;
+        font-family: "courier 10 pitch", "courier new", monospace;
+        border: 1px solid #4D8450;
+}       
+
+#search input[type=submit] {
+        border: 0;
+        background: none;
+        color: #B8DEB3;
+}
+
+/*
+   screen readers get an option to skip right to the content
+*/
+
+#skipnav {
+        text-indent: -999em;
+        display: block;
+        float: right;
+}
+
+/* styles used for various table based displays (talks, classes, phonebook) */
+/* our basic colors  -- sometime setup php processing for constants
+	#d6dede         normal item background
+	#026037         dotted line border color/active background
+	#edeef3         footer background
+	#e1f2da         right nav background
+*/
+
+/* classtable is now used for Students and Courses */
+.classtable {
+	text-decoration: none;
+ 	width: 98%;
+	border: 1px solid black;
+	border-collapse: collapse;
+}
+
+.classtable .heading, .centered {
+	background-color: #e1f2da;
+	font-weight: bold;
+	font-size: 115%; 
+	line-height: 150%;
+	text-align: center;
+}
+
+.classtable .center {	text-align: center; }
+
+.classtable .centered {
+	text-align: center;
+	text-indent: 0;
+	width: 6em;
+}
+.classtable th {
+	background-color: #e1f2da;
+	font-weight: bold;
+/* this messes with current class index page
+	text-align: left; 
+	text-indent: 2em;
+*/
+	border: 1px solid black; 
+}
+.classtable td { border: 1px solid black; padding: 0px .5em 0px .5em; }
+
+.classtable a:hover {
+	color: black;
+	text-decoration: none;
+}
+
+.classtable .framed { 
+	background-color: white;
+	font-size:smaller;
+}
+
+.classtable .framed a { color:#007030; }
+
+/* checkmark for classes */
+.check a { display: block; }
+td.check { text-align: center; }
+.check a:hover {
+	background-image: url(../i/OrangeDot.gif);
+	background-repeat: no-repeat;
+	background-position: center center;
+	text-decoration: none;
+}
+
+.articles { 
+	padding: 0px;
+}
+
+.articles h3 {
+	margin: 0px;
+	padding: .2em 1em .2em 1em;
+	background-color: #d6dede;
+	text-decoration: none;
+	font-weight: bold;
+	color: #222;
+	font-family: verdana, helvetica, arial, "bitstream vera sans", sans-serif;
+}
+
+.articles ul { 
+	margin: 0px;
+	list-style-type: none;
+/* 	border-top: black solid 1px;  
+	border-bottom: black solid 1px;  */
+}
+.articles li { margin-left: 1.5em; }
+
+
+/* tab-based selection lists */
+/* .typetab { float: left; } /* clear:left; } */
+
+.tab { margin-bottom: .2em; }
+
+.tab ul {
+	margin-bottom: 0; 
+	list-style: none;
+}
+
+.tab li {
+	margin-right: .3em; 
+	padding: 0px 0px 3px 0px;
+	float: left; 
+	width: 6em;		/* IE needs a specific width */
+	background: #d6dede;
+}
+
+/* Typetabs are used for the Talks list to separate types of talks. */
+.typetab {
+	margin-bottom: 0; 
+	list-style: none;
+	overflow: auto;
+}
+
+.typetab li {
+	margin-right: .3em; 
+	line-height: 90%;
+	float: left;
+	width: 8em;		/* IE needs a specific width */
+	background: #d6dede;	/* default color */
+	text-align: center;
+	height: 4em;
+	padding: .5em;
+        border-radius: 5px;
+}
+
+.typetab .current { background: #e1f2da; }
+
+/* hover activated tables */
+ul#tabid li { position: relative; float: left; }
+ul#tabid li.tabitem ul { display: none; } /* .tabitem works with IE */ 
+ul#tabid li:hover > ul { display: inline; position: absolute; top: 100%;}
+ul#tabid li ul li { text-align: center; line-height: 120%; }
+
+
+/* hacks for IE5-6 hovering */
+li.tabitemCSStoShow { 
+	display: block; 
+	text-align: center; 
+	padding: 0; 
+	width: 6em;
+}
+li.tabitemCSStoShow ul { 
+	display: block; 
+	position: absolute; 
+	left: -3.1em; 
+	top: 100%; 
+}
+
+/* alumni listing tables */
+.alumni { 
+	border: black solid 1px; 
+	/* width: 98%;  */
+	margin-top: .75em;
+}
+.alumni .centered { 
+	background-color: #e1f2da;
+	background-color: #c8ebc8;	/* this is the color from the menu */
+	font-weight: bold;
+	font-size: 115%; 
+	line-height: 150%;
+	text-align: center;
+}
+.alumni .section { margin: .3em .5em .3em .5em;  }
+.alumni .section .separator { margin: 0 -.5em  0 -.5em; }
+.alumni .email  { float: right; }
+.alumni table { border-collapse: collapse; }
+.alumni tr { border: 1px solid black; /* padding: 0px .5em 0px .5em; */}
+
+li.tabitem.current { background: #c8ebc8; /* #e1f2da; */}
+
+/* .tabitem { text-align: center; padding-bottom: .4em; } */
+
+.tabitem {
+        border-radius: 5px;
+	background-color: #e1f2da;
+        padding: 5px;
+        position: relative;
+        display: inline-block;
+        min-width: 5em;
+        text-align: center;
+        cursor: default;
+}
+
+.tabitem a { text-decoration: none; }
+.tabitem a:hover { color: black; }
+
+.tabitem .current {
+        background-color: #A8C4DA;
+        border-radius: 5px;
+        margin: -5px;
+        padding: 5px;
+}
+
+.tabitem .current a { color: #446184; }
+
+.tabitem ul {
+        border-bottom-right-radius: 5px;
+        border-bottom-left-radius: 5px;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        margin: 0;
+        margin-top: -5px;  /* skip up over the radius */
+        padding: 0;
+        list-style: none;
+        background-color: inherit;
+        width: 100%;
+        display: none;
+}
+
+.tabitem:hover ul {
+        display: block;
+}
+
+/*
+   basic two column layout 30%-70%
+*/
+.column-50 {
+	float: left;
+        width: 50%;
+}
+.column-30 {
+	float: left;
+        width: 30%;
+}
+
+.column-30 ul {
+	list-style: none;
+	margin-left: -3em;
+	margin-top: 0px;
+}
+
+.column-70 {
+	float: left;
+	width: 70%;
+}
+
+.column-70 ul, .column-50 ul {
+	margin-left: -1em;
+	margin-top: 0px;
+}
+
+.column-30 h2, .column-50 h2 { margin: .5em 0 0 0; }
+.column-70 h2 { margin: 0; }
+.column-30 dl, .column-70 dl { margin-top: 0px; }
+
+.column-70 dd { margin-bottom: .5em; }
+
+/*
+   two equal column layout
+*/
+
+/* the UO required links at the top of every page */
+#uobar {
+        background-color: black;
+        height: 35px;
+        position: relative;
+        z-index: 1000;
+        background-image: url(../i/uologo.png);
+        background-repeat: no-repeat;
+        border-bottom: 1px solid #333;
+}
+
+#uolink {
+        display: block;
+        height: 35px;
+        width: 250px;
+}
+
+#uolinks {
+        position: absolute;
+        right: 2em;
+        top: 20%;
+        color: #aaa;
+}
+
+#uolinks a {
+        text-decoration: none;
+        color: #fff;
+}
+
+/* documents archive */
+.documents { list-style-type: none; }
+.documents li { margin-top: 1em; }
+.documents .heading { 
+	border: 2px solid #9bd; 
+	background-color: #d6dede;
+	padding: .5em;
+	margin-top: 2em;
+	/* margin-bottom: 1em; */
+	text-align: center;
+}
+.documents .title { 
+	font-size: 110%; 
+	font-weight: bolder; 
+}
+.documents .authors { font-weight: bolder; padding: 0 1em 0 1em; }
+.documents .committee { font-style: italic; padding-left: 1em;}
+.documents .type { padding-left: 1em;}
+.documents .date { font-style: italic; padding-left: 1em; }
+.documents .keywords { padding-left: 1em; }
+
+.documents .abstract li { margin-top: 0; }
+
+/* Profiles, News lists */
+.lists h1 {
+        margin-bottom: 0px;
+}
+
+.lists h3 {
+        margin-bottom: 0px;
+        margin-top: 1em;
+}
+
+.lists ul {
+        margin: 0px;
+        padding: 0px;
+        list-style: none;
+}
+
+.lists ul li {
+        overflow: hidden;
+}
+
+.lists img {
+        float: left;
+        margin-top: .3em;
+        border: 1px solid #aaa;
+        box-shadow: 1px 1px 1px #bbb;
+        margin-right: 1em;
+	height: 5em;
+	width: 5em;
+}
+
+.tracks { margin-bottom: 0; }
+
+/* classes page */
+.cdesc dt { font-weight: bold; }
+.cdesc dd { margin-left: 2em; }
+.cdesc ol { margin-left: -1.5em; }
+.cdesc ul { margin-left: -2em; }
+.disappear { display: none; color: olive; padding: .5em; }
+.cname { font-weight: bolder; }
+.cname:hover .disappear { display: block; }
