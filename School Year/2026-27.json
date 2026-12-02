@@ -14,6 +14,18 @@
         "prerequisites": []
       },
       {
+        "title": "course 2 test",
+        "url": "https://www.uoregon.edu/",
+        "terms": {
+          "fall": "https://www.uoregon.edu/",
+          "winter": "https://www.uoregon.edu/",
+          "spring": "https://www.uoregon.edu/",
+          "summer": "https://www.uoregon.edu/"
+        },
+        "prerequisites": ["take a lot of classes"]
+      },
+    
+      {
         "title": "CS 102 Fundamentals of Computer and Information Security",
         "url": "https://classes.cs.uoregon.edu/index.php?course=cs102&year=25",
         "terms": {
@@ -22,7 +34,8 @@
             "target": "_parent"
           },
           "winter": {
-            "url": "https://classes.cs.uoregon.edu/index.php?course=cs102"
+            "url": "https://classes.cs.uoregon.edu/index.php?course=cs102",
+            "target": "_parent"
           },
           "spring": {
             "url": "https://classes.cs.uoregon.edu/index.php?course=cs102"
